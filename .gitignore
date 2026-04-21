@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+*.whl
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Model weights (large files)
+backend/saved_model/pytorch_model.bin
+backend/saved_model/model.safetensors
+*.bin
+*.safetensors
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log

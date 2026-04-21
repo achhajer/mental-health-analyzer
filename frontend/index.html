@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI-assisted mental health text pattern analysis tool.">
+    <title>Signal - Mental Health Text Analysis</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sticky Navigation -->
+    <nav class="top-nav" aria-label="Main Navigation">
+        <div class="nav-container max-w-container">
+            <div class="logo">
+                <img src="assets/logo.svg" alt="Signal Logo" width="24" height="24" class="logo-icon">
+                <span class="brand-name">Signal</span>
+            </div>
+            <a href="#how-it-works" class="nav-link">How it works</a>
+        </div>
+    </nav>
+
+    <main class="main-content max-w-container">
+        <!-- Hero Section -->
+        <header class="hero-section">
+            <div class="hero-text">
+                <span class="trust-badge">
+                    <img src="assets/icons/shield.svg" alt="" width="16" height="16">
+                    Private & Secure
+                </span>
+                <h1 class="hero-title">Share your story. See pattern-based mental health signals.</h1>
+                <p class="hero-description">
+                    This tool analyzes your written story and estimates how strongly it matches seven trained categories.
+                </p>
+            </div>
+            <div class="hero-illustration">
+                <img src="assets/images/hero-illustration.svg" alt="Abstract mind signals illustration" width="200" height="200">
+            </div>
+        </header>
+
+        <!-- Disclaimer Block -->
+        <section class="disclaimer-block card soft-shadow" aria-labelledby="disclaimer-heading">
+            <img src="assets/icons/info.svg" alt="" width="20" height="20" class="disclaimer-icon">
+            <div class="disclaimer-text">
+                <h2 id="disclaimer-heading" class="sr-only">Disclaimer</h2>
+                <p><strong>This is an AI screening aid, not a medical diagnosis.</strong> Please consult a healthcare professional for clinical evaluation.</p>
+            </div>
+        </section>
+
+        <!-- Main Input Form -->
+        <section class="input-section" aria-labelledby="form-heading">
+            <h2 id="form-heading" class="sr-only">Analyze your story</h2>
+            <form id="analysis-form" class="card main-card interactive-shadow">
+                <div class="input-group">
+                    <label for="story-input" class="input-label">Tell your story</label>
+                    <textarea 
+                        id="story-input" 
+                        class="story-textarea" 
+                        placeholder="Write about how you have been feeling, thinking, or coping lately..."
+                        rows="8"
+                        required></textarea>
+                    <div class="textarea-footer">
+                        <span id="char-count" class="char-count" aria-live="polite">0 characters</span>
+                        <span class="helper-text">Your text is processed locally and never permanently stored.</span>
+                    </div>
+                </div>
+                
+                <div id="error-alert" class="alert error-alert hidden" role="alert">
+                    <img src="assets/icons/alert.svg" alt="Error" width="16" height="16">
+                    <span id="error-message">An error occurred. Please try again.</span>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" id="submit-btn" class="btn btn-primary">
+                        <span class="btn-text">Analyze story</span>
+                        <div id="loading-spinner" class="spinner hidden" aria-hidden="true"></div>
+                    </button>
+                    <button type="button" id="reset-btn" class="btn btn-secondary hidden">
+                        Clear & Start Over
+                    </button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Results Section (Hidden initially) -->
+        <section id="results-section" class="results-section hidden" aria-labelledby="results-heading" aria-live="polite">
+            <h2 id="results-heading" class="section-title">Your result overview</h2>
+            
+            <div class="results-grid">
+                <!-- Top Result Card -->
+                <div class="result-card top-result-card card soft-shadow">
+                    <div class="card-header">
+                        <img src="assets/icons/brain.svg" alt="" width="20" height="20">
+                        <h3>Strongest match</h3>
+                    </div>
+                    <div class="top-result-content">
+                        <div id="top-label-name" class="top-label-name">--</div>
+                        <div id="top-label-prob" class="top-label-prob">--%</div>
+                    </div>
+                </div>
+
+                <!-- Interpretation Callout -->
+                <div class="interpretation-card card highlight-card soft-shadow">
+                    <h3>How to read this</h3>
+                    <p id="interpretation-text" class="interpretation-text">
+                        Loading interpretation...
+                    </p>
+                </div>
+            </div>
+
+            <!-- Top 3 Categories Summary -->
+            <div class="ranked-section card soft-shadow mt-6">
+                <h3 class="subsection-title">Most likely categories</h3>
+                <div id="top-three-container" class="top-three-flex">
+                    <!-- Dynamic Top 3 Cards Go Here -->
+                </div>
+            </div>
+
+            <!-- Full Probability Bars -->
+            <div class="probability-section card soft-shadow mt-6">
+                <h3 class="subsection-title">All category probabilities</h3>
+                <div id="prob-bars-container" class="prob-bars-list">
+                    <!-- Dynamic Bars Go Here -->
+                </div>
+            </div>
+
+            <div class="support-resources card alert-card soft-shadow mt-6">
+                <h3 class="subsection-title">Support matters</h3>
+                <p>A professional evaluation is necessary for any diagnosis. If you are struggling, please reach out to a trusted professional or counselor.</p>
+            </div>
+        </section>
+
+        <section id="how-it-works" class="how-it-works-section mt-12">
+            <h2>How it works</h2>
+            <p>Our model has been trained on thousands of text samples to recognize patterns associated with different mental health conditions. It estimates probability scores based on the linguistic structure and vocabulary of your story.</p>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-container max-w-container">
+            <p class="footer-note">
+                <strong>Emergency:</strong> If you are in immediate danger or crisis, contact local emergency or crisis support services immediately.
+            </p>
+            <p class="footer-copy">&copy; 2026 Signal Mental Health Tool. For demonstrational purposes.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

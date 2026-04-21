@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- Soft organic shape background -->
+  <path d="M165.7 63.5C183.1 82.2 195.9 108.9 188.8 129.6C181.7 150.3 154.8 165.1 129 175.7C103.2 186.3 78.5 192.7 54.8 183.3C31.1 174 8.5 148.9 2.1 120.7C-4.3 92.5 9.7 61.2 31.8 38.3C53.9 15.4 84.1 0.9 110.8 1.4C137.5 1.8 148.3 44.8 165.7 63.5Z" fill="#F1F5F9" />
+  
+  <!-- Abstract lines / connected dots representing clarity -->
+  <circle cx="100" cy="90" r="12" fill="#3B82F6" fill-opacity="0.2"/>
+  <circle cx="100" cy="90" r="6" fill="#3B82F6"/>
+  
+  <circle cx="60" cy="65" r="8" fill="#14B8A6" fill-opacity="0.2"/>
+  <circle cx="60" cy="65" r="4" fill="#14B8A6"/>
+  
+  <circle cx="145" cy="75" r="10" fill="#6366F1" fill-opacity="0.2"/>
+  <circle cx="145" cy="75" r="5" fill="#6366F1"/>
+  
+  <circle cx="70" cy="130" r="14" fill="#3B82F6" fill-opacity="0.15"/>
+  <circle cx="70" cy="130" r="7" fill="#3B82F6"/>
+  
+  <circle cx="130" cy="140" r="9" fill="#14B8A6" fill-opacity="0.2"/>
+  <circle cx="130" cy="140" r="4" fill="#14B8A6"/>
+  
+  <!-- Connecting minimal lines -->
+  <path d="M60 65 L100 90 L145 75" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 4" />
+  <path d="M100 90 L70 130 L130 140 Z" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <path d="M100 90 L130 140" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="4 4"/>
+</svg>
