@@ -67,7 +67,7 @@ document.addEventListener("DOMContentLoaded", () => {
         hideError();
 
         try {
-            const response = await fetch('/predict', {
+            const response = await fetch('https://ayushchhajer-roberta-disorder.hf.space/predict', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json'
